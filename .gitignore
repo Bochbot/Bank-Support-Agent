@@ -1,0 +1,10 @@
+.planning/
+.env
+knowledge_base/data/chroma_db/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/settings.local.json
+Take_Home_Assignment_Customer_Service_Support_System.pdf
+/.claude
